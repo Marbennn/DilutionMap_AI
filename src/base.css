@@ -22,7 +22,6 @@ section[id] { scroll-margin-top: 90px; }
 .skip-link:focus { transform: none; }
 .site-header { position: fixed; z-index: 10; top: 16px; left: 0; right: 0; padding: 0 16px; pointer-events: none; }
 .inner-page .site-header { top: 22px; }
-.inner-page::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: #050505; }
 .topbar { width: 100%; max-width: 980px; min-height: 58px; margin: 0 auto; padding: 6px 8px 6px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid rgb(14 26 19 / 8%); border-radius: 40px; background: rgb(255 255 255 / 82%); backdrop-filter: blur(24px); box-shadow: 0 12px 34px rgb(14 26 19 / 8%); pointer-events: auto; }
 .brand { display: inline-flex; align-items: center; flex-shrink: 0; gap: 8px; font-size: 18px; font-weight: 800; letter-spacing: -.54px; line-height: 1; white-space: nowrap; }
 .brand img { width: 21px; height: 19px; }
