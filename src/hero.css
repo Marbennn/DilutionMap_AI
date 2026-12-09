@@ -1,0 +1,56 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: clamp(620px, 100svh, 963px);
+  background: #f4f1e7;
+}
+.hero-art { position: absolute; inset: -3.02% -6% auto; height: 112%; z-index: -3; }
+.hero-ledgers, .hero-region { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-region { object-fit: fill; }
+.hero::after { content: ''; position: absolute; inset: auto 0 0; height: 6%; background: linear-gradient(transparent, rgba(14,26,19,.09)); z-index: -1; }
+.hero-scanline { position: absolute; top: 18%; left: .4%; right: .4%; height: 1px; background: rgba(234,179,8,.62); }
+.hero-scanline::after { content: ''; position: absolute; inset: -42px 0; background: linear-gradient(transparent, rgba(234,179,8,.22), transparent); }
+.hero-heading { position: absolute; text-align: center; inset: 14% 16px auto; }
+.hero-heading p { font: 500 11.5px/1.6 var(--mono); text-transform: uppercase; letter-spacing: 1.84px; color: #854d0e; }
+.hero-heading h1 { font-size: clamp(45px, 5.5vw, 77.6px); font-weight: 800; letter-spacing: -.04em; line-height: .98; margin-top: 12px; }
+.hero-ocr { position: absolute; top: 42%; border: 1px solid; border-radius: 12px; background: rgba(255,255,255,.85); backdrop-filter: blur(12px); box-shadow: 0 1px 3px #0002, 0 1px 2px #0001; }
+.hero-ocr span { display: block; font: 600 10px/16px var(--mono); }
+.hero-ocr strong { display: block; margin: 4px 0 2px; font-size: 13px; line-height: 1.6; }
+.hero-ocr small { display: block; font: 500 11px/1.6 var(--mono); }
+.hero-ocr.printed { left: 4%; width: 195px; padding: 12px; border-color: rgb(234 179 8 / 36%); }
+.hero-ocr.printed span { color: #854d0e; }
+.hero-ocr.printed small { color: #5d6c63; }
+.hero-ocr.handwritten { right: 6%; width: 210px; padding: 14px; border-color: rgb(124 58 237 / 25%); }
+.hero-ocr.handwritten strong { font-size: 14px; }
+.hero-ocr.handwritten span { color: #5b21b6; }
+.hero-ocr.handwritten small { color: #b45309; }
+.hero-scanbox { position: absolute; z-index: -1; top: 39%; left: 36.1%; width: 27.8%; height: 22.2%; border: 1px solid rgba(202,138,4,.27); }
+.hero-readout { position: absolute; left: 55.7%; top: 61.4%; padding: 14px 15px; border: 1px solid rgba(14,26,19,.35); border-radius: 4px; }
+.hero-readout::before, .hero-readout::after { content: ''; position: absolute; width: 22px; height: 1px; background: #ca8a04bb; top: 12px; left: -35px; }
+.hero-readout::after { transform: rotate(90deg); }
+.hero-readout b { font: 600 10.5px/1.6 var(--mono); color: #854d0e; text-transform: uppercase; letter-spacing: 1.47px; }
+.hero-readout pre { margin: 6px 0 0; padding: 6px 10px; border-radius: 6px; background: #fffb; backdrop-filter: blur(8px); font: 500 11px/1.6 var(--mono); letter-spacing: 1.1px; }
+.hero-foot { position: absolute; left: 32px; right: 34px; bottom: 32px; display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; color: #35463d; font: 500 11px/1.7 var(--mono); letter-spacing: 1.32px; text-transform: uppercase; }
+.hero-jumps, .hero-explore, .hero-explore span { display: flex; align-items: center; }
+.hero-jumps { gap: 16px; }
+.hero-jumps a:first-child { color: #854d0e; font-weight: 600; }
+.hero-jumps a:hover { text-decoration: underline; }
+.hero-explore { gap: 10px; }
+.hero-explore span { border: 1px solid #35463d99; border-radius: 50%; width: 20px; height: 20px; justify-content: center; }
+.hero-explore img { width: 12px; }
+.hero-grip { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); width: 120px; height: 3px; background: #35463d33; border-radius: 3px; }
+@media (max-width: 740px) {
+  .hero { height: clamp(680px, 96svh, 900px); }
+  .hero-heading { top: max(150px, 19%); }
+  .hero-heading h1 { max-width: 590px; margin: 12px auto 0; font-size: clamp(44px, 9vw, 62px); text-wrap: balance; }
+  .hero-heading p { font-size: 10px; letter-spacing: 1.2px; }
+  .hero-scanline { top: 25%; }
+  .hero-ocr.printed, .hero-ocr.handwritten { padding: 10px; width: auto; }
+  .hero-ocr.printed { left: 4%; top: 43%; }
+  .hero-ocr.handwritten { right: 4%; top: 54%; }
+  .hero-readout { left: 15%; top: 69%; padding: 8px 10px; }
+  .hero-scanbox { left: 22%; top: 40%; width: 51%; }
+  .hero-foot { left: 18px; right: 18px; bottom: 22px; font-size: 9px; letter-spacing: .7px; }
+  .hero-explore, .hero-grip { display: none; }
+}

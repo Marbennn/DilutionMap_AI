@@ -1,0 +1,128 @@
+.how-page.container {
+  --how-muted: #5d6c63;
+  --how-brown: #854d0e;
+  --how-mono: var(--mono, "Geist Mono", ui-monospace, Consolas, monospace);
+  padding-top: 126px;
+  padding-bottom: 118px;
+  color: #202020;
+  font-weight: 500;
+}
+
+.how-page :where(h1, h2, h3, p, ol, dl, dd) { margin: 0; }
+.how-page .how-icon { display: block; flex: none; }
+.how-intro { max-width: 780px; }
+.how-eyebrow { color: var(--how-brown); font-size: 13px; font-weight: 600; line-height: 1.6; }
+.how-intro h1 {
+  margin-top: 8px;
+  font-size: clamp(34px, 5vw, 46px);
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.how-lead { margin-top: 16px; color: var(--how-muted); font-size: 16px; line-height: 1.6; }
+.how-workflow, .how-engine, .how-control { margin-top: 48px; }
+.how-section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.how-kicker { color: var(--how-muted); font-size: 12.5px; font-weight: 600; line-height: 20px; letter-spacing: .06em; text-transform: uppercase; }
+.how-section-heading h2, .how-engine h2 {
+  margin-top: 4px;
+  font-weight: 800;
+  line-height: 1.6;
+  letter-spacing: -.025em;
+}
+.how-section-heading h2 { font-size: 28px; }
+.how-engine h2 { font-size: 26px; }
+.how-sandbox, .how-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  line-height: 1.6;
+  text-decoration: none;
+}
+.how-page .how-sandbox { color: var(--how-brown); font-size: 14px; }
+.how-sandbox:hover { text-decoration: underline; }
+.how-steps { margin-top: 24px; padding: 0; list-style: none; border-block: 1px solid rgb(14 26 19 / 10%); }
+.how-step {
+  display: grid;
+  grid-template-columns: minmax(0, .44fr) minmax(0, .56fr);
+  align-items: center;
+  column-gap: 40px;
+  padding: 28px 12px;
+}
+.how-step + .how-step { border-top: 1px solid rgb(14 26 19 / 8%); }
+.how-step-copy { display: flex; gap: 24px; align-items: flex-start; }
+.how-step-number { padding-top: 2px; font: 700 32px/1 var(--how-mono); letter-spacing: -.04em; color: #93a298; }
+.how-step-copy h3 { font-size: 19px; font-weight: 700; letter-spacing: -.02em; line-height: 1.6; }
+.how-step-copy p { margin-top: 4px; color: var(--how-muted); font-size: 14px; line-height: 1.5; }
+.how-example {
+  width: 100%;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid rgb(14 26 19 / 9%);
+  border-radius: 10px;
+  color: var(--how-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+.how-mono { font-family: var(--how-mono); }
+.how-spread { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.how-supplier { display: flex; align-items: center; gap: 10px; color: #202020; font-size: 13px; }
+.how-supplier strong { padding: 2px 8px; border-radius: 5px; background: #f3f5f4; font: 700 12px/1.6 var(--how-mono); }
+.how-note { display: block; padding: 14px; font-family: inherit; font-size: 11.5px; font-weight: 500; text-align: left; cursor: pointer; }
+.how-note:hover { border-color: #ca8a04; }
+.how-note-value {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid rgb(14 26 19 / 6%);
+  color: #35463d;
+  font: 500 12.5px/1.6 var(--how-mono);
+}
+.how-note-value strong { padding: 2px 8px; border: 1px solid #ca8a04; border-radius: 5px; color: var(--how-brown); background: rgb(254 240 138 / 75%); font-size: 12px; }
+.how-gap { padding: 16px; }
+.how-totals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.how-totals dt { font-size: 11px; }
+.how-totals dd { margin-top: 2px; color: #202020; font: 600 13px/1.6 var(--how-mono); }
+.how-net-gap { margin-top: 14px; border-top: 1px solid rgb(14 26 19 / 6%); padding-top: 10px; }
+.how-net-gap strong { color: #b91c1c; font: 700 12px/1.6 var(--how-mono); }
+.how-gap-bar { margin-top: 6px; height: 8px; border-radius: 999px; background: linear-gradient(to right, #545454 92%, #ef4444 92%); }
+.how-export { background: rgb(236 253 245 / 45%); border-color: rgb(16 185 129 / 30%); }
+.how-export strong { display: flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid rgb(16 185 129 / 40%); border-radius: 6px; background: #ecfdf5; color: #047857; font-weight: 700; }
+.how-stage-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.how-card { border: 1px solid rgb(14 26 19 / 8%); border-radius: 16px; background: #fff; box-shadow: 0 1px 1px rgb(14 26 19 / 6%), 0 .55px .69px rgb(14 26 19 / 10%); }
+.how-stage { padding: 24px; }
+.how-stage-label { color: var(--how-brown); font: 700 12px/1.6 var(--how-mono); }
+.how-stage-icon { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 10px; border: 1px solid rgb(234 179 8 / 35%); background: #fef9c3; }
+.how-stage h3 { margin-top: 14px; font-size: 17px; line-height: 1.6; letter-spacing: -.015em; font-weight: 700; }
+.how-stage p { margin-top: 6px; color: var(--how-muted); font-size: 14px; line-height: 1.6; }
+.how-control { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding: 28px; }
+.how-control-copy { max-width: 740px; }
+.how-control-copy h2 { display: flex; gap: 10px; align-items: center; font-size: 16px; font-weight: 700; line-height: 1.6; }
+.how-control-copy h2 span { display: grid; place-items: center; width: 20px; height: 20px; }
+.how-control-copy p { margin-top: 10px; color: #35463d; font-size: 14.5px; line-height: 1.65; }
+.how-control-action { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; border-left: 1px solid rgb(14 26 19 / 8%); padding-left: 24px; }
+.how-control-action p { color: var(--how-muted); font-size: 13px; line-height: 1.6; }
+.how-control-action strong { color: #202020; }
+.how-open { padding: 8px 16px; border-radius: 999px; border: 1px solid rgb(202 138 4 / 42%); background: #fde047; color: #202020; font-family: inherit; font-size: 13px; cursor: pointer; }
+.how-open:hover { background: #ffda26; }
+
+@media (max-width: 900px) {
+  .how-step { column-gap: 24px; padding-inline: 4px; }
+  .how-step-copy { gap: 14px; }
+  .how-control { flex-wrap: wrap; }
+  .how-control-action { flex-wrap: wrap; flex-direction: row; align-items: center; border-left: 0; padding-left: 0; }
+}
+
+@media (max-width: 700px) {
+  .how-page.container { padding-top: 132px; padding-bottom: 64px; }
+  .how-section-heading { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .how-section-heading h2, .how-engine h2 { margin-top: 6px; font-size: 24px; line-height: 1.25; }
+  .how-step { grid-template-columns: 1fr; row-gap: 16px; padding: 24px 0; }
+  .how-step-number { font-size: 26px; }
+  .how-steps { margin-top: 18px; }
+  .how-stage-grid { grid-template-columns: 1fr; }
+  .how-stage, .how-control { padding: 20px; }
+  .how-batch, .how-export, .how-note .how-spread { flex-wrap: wrap; gap: 6px 10px; }
+  .how-control-action { flex: 1 1 100%; padding-top: 16px; border-top: 1px solid rgb(14 26 19 / 8%); }
+  .how-workflow, .how-engine, .how-control { margin-top: 36px; }
+}
