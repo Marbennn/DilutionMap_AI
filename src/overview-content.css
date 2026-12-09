@@ -24,7 +24,7 @@
 .ov-metrics dd { font: 700 42px/1 var(--mono,monospace); letter-spacing: -.04em; }
 .ov-metrics > div:nth-child(2) dd { color: #854d0e; }
 .ov-metrics dt { font: 500 11px/1.6 var(--mono,monospace); text-transform: uppercase; letter-spacing: 1.54px; color: #5d6c63; }
-.ov-hub { padding-top: 40px; }
+.ov-hub { padding-top: 40px; padding-bottom: 32px; }
 .ov-hub-grid { display: grid; gap: 28px; grid-template-columns: minmax(0,1.396fr) minmax(0,1fr); align-items: start; }
 .ov-column { min-width: 0; }
 .ov-hub-intro { padding: 4px 0; }
