@@ -1,0 +1,86 @@
+.auth-illustration {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  min-width: 0;
+  overflow: hidden;
+  padding: 36px;
+  background: #09120e;
+  color: #fff;
+}
+
+.auth-artwork {
+  position: absolute;
+  z-index: -1;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 100%;
+  height: auto;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.auth-illustration-signup .auth-artwork {
+  width: 112%;
+}
+
+.auth-illustration h2 {
+  max-width: 340px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.auth-illustration-label {
+  margin-bottom: 9px;
+  color: #fef08a;
+  font: 500 10.5px/1.6 var(--mono);
+  letter-spacing: 1.35px;
+  text-transform: uppercase;
+}
+
+.auth-illustration-details > p {
+  max-width: 355px;
+  color: rgb(255 255 255 / 78%);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.auth-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 17px;
+  border-top: 1px solid rgb(255 255 255 / 13%);
+}
+
+.auth-stats dt {
+  font: 700 16px/1.6 var(--mono);
+}
+
+.auth-stats div:nth-child(2) dt {
+  color: #fef08a;
+}
+.auth-illustration-reset .auth-stats div:nth-child(2) dt { color: #c4b5fd; }
+.auth-illustration-reset .auth-stats div:nth-child(3) dt { color: #fef08a; }
+
+.auth-stats dd {
+  margin-top: 4px;
+  color: rgb(255 255 255 / 65%);
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+@media (max-width: 920px) {
+  .auth-illustration { padding-inline: 28px; }
+}
+
+@media (max-width: 740px) {
+  .auth-illustration { min-height: 400px; padding: 28px; }
+}

@@ -1,0 +1,49 @@
+.auth-card-verification .auth-topline { margin-bottom: 24px; }
+.auth-card-verification .auth-description strong {
+  color: #202020;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.auth-card-verification .auth-step-badge {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 14px;
+  border: 1px solid rgb(244 194 42 / 57%);
+  border-radius: 13px;
+  background: #fef9c3;
+}
+
+.auth-code-input { min-height: 48px; }
+.auth-input.auth-code-input input {
+  font: 600 20px/1.4 var(--mono);
+  text-align: center;
+  letter-spacing: clamp(14px, 4vw, 26px);
+  text-indent: clamp(14px, 4vw, 26px);
+}
+.auth-input.auth-code-input input::placeholder { color: #929292; }
+.auth-verification-form .auth-submit { margin-top: 16px; }
+
+.auth-verification-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #5d6c63;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.auth-verification-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.auth-verification-actions a img { width: 12px; height: 12px; }
+.auth-verification-actions button:disabled {
+  color: #767676;
+  cursor: default;
+  text-decoration: none;
+}

@@ -59,13 +59,13 @@ function Solutions({ openPanel }) {
   </section>;
 }
 
-function HubIntro({ openPanel }) {
+function HubIntro({ workspaceHref }) {
   return <header className="ov-hub-intro">
     <div className="ov-kicker">Interactive Workspace Hub</div>
     <h2 id="workspace-heading">Reconcile <span className="ov-doc-stack" aria-hidden="true">{['invoice', 'order', 'handwriting', 'receipt'].map(name =>
       <span key={name}><img width="16" height="16" src={art + name + '.svg'} alt="" /></span>)}</span> financial<br /> records with zero blind spots</h2>
     <div className="ov-actions">
-      <button className="button primary" onClick={() => openPanel('workspace')}>Start reconciliation {arrow}</button>
+      <a className="button primary" href={workspaceHref}>Start reconciliation {arrow}</a>
       <a href="/how-it-works" className="button secondary">How it works</a>
       <span className="ov-social"><span className="ov-faces">{['elena', 'marcus', 'arthur'].map(person => <img key={person} src={'/assets/about/' + person + '.png'} width="32" height="32" alt="" loading="lazy" />)}</span>+1,420 finance teams</span>
     </div>
@@ -137,19 +137,19 @@ function Variance({ showBatch }) {
   </section>;
 }
 
-export default function OverviewContent({ openPanel }) {
+export default function OverviewContent({ openPanel, workspaceHref }) {
   const showBatch = row => openPanel({ title: row.supplier, description: row.id + ' · ' + row.batch + '. ' + row.issue + '. Audited volume ' + peso(row.amount) + ' · ' + row.confidence + ' OCR.' });
   return <div className="ov-content">
     <Solutions openPanel={openPanel} />
     <section className="container ov-hub" id="workspace" aria-labelledby="workspace-heading">
       <div className="ov-hub-grid">
-        <div className="ov-column"><HubIntro openPanel={openPanel} /><Featured openPanel={openPanel} /><Ledger showBatch={showBatch} /></div>
+        <div className="ov-column"><HubIntro workspaceHref={workspaceHref} /><Featured openPanel={openPanel} /><Ledger showBatch={showBatch} /></div>
         <div className="ov-column"><ModuleIndex openPanel={openPanel} /><Variance showBatch={showBatch} /></div>
       </div>
       <div className="ov-cta">
         <div><h2>Verify printed invoices and handwritten delivery notes in one workspace</h2>
           <p>Review side-by-side OCR bounding boxes, simulate invoice deductions before payout, or switch roles to preview Admin and Super Admin governance screens.</p></div>
-        <div className="ov-actions"><button className="button primary" onClick={() => openPanel('workspace')}>Sign in to workspace {arrow}</button><button className="button secondary" onClick={() => openPanel('signup')}>Create business account</button></div>
+        <div className="ov-actions"><a className="button primary" href={workspaceHref}>Sign in to workspace {arrow}</a><a className="button secondary" href="/sign-up">Create business account</a></div>
       </div>
     </section>
   </div>;

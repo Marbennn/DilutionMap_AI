@@ -21,7 +21,6 @@ section[id] { scroll-margin-top: 90px; }
 .skip-link { position: fixed; top: 4px; left: 4px; z-index: 50; transform: translateY(-160%); border-radius: 8px; padding: 8px 14px; background: white; }
 .skip-link:focus { transform: none; }
 .site-header { position: fixed; z-index: 10; top: 16px; left: 0; right: 0; padding: 0 16px; pointer-events: none; }
-.inner-page .site-header { top: 22px; }
 .topbar { width: 100%; max-width: 980px; min-height: 58px; margin: 0 auto; padding: 6px 8px 6px 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid rgb(14 26 19 / 8%); border-radius: 40px; background: rgb(255 255 255 / 82%); backdrop-filter: blur(24px); box-shadow: 0 12px 34px rgb(14 26 19 / 8%); pointer-events: auto; }
 .brand { display: inline-flex; align-items: center; flex-shrink: 0; gap: 8px; font-size: 18px; font-weight: 800; letter-spacing: -.54px; line-height: 1; white-space: nowrap; }
 .brand img { width: 21px; height: 19px; }
@@ -67,7 +66,7 @@ section[id] { scroll-margin-top: 90px; }
 @media (max-width: 1150px) { .footer-main { flex-wrap: wrap; } }
 @media (max-width: 740px) {
   .container { padding-inline: 18px; }
-  .site-header, .inner-page .site-header { top: 10px; padding-inline: 10px; }
+  .site-header { top: 10px; padding-inline: 10px; }
   .topbar { display: grid; grid-template-columns: 1fr auto; gap: 6px; padding: 8px; border-radius: 22px; }
   .topbar .brand { margin-left: 6px; font-size: 16px; }
   .public-nav { grid-row: 2; grid-column: 1/-1; justify-content: center; }

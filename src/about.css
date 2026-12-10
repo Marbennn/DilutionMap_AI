@@ -125,7 +125,7 @@
 .about-cta h2.about-label { color: #202020; font-weight: 700; }
 .about-cta p { margin-top: 12px; font-size: 14.5px; line-height: 1.6; }
 .about-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; flex-shrink: 0; }
-.about-actions :is(a, button) {
+.about-actions a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -142,8 +142,8 @@
   text-decoration: none;
   cursor: pointer;
 }
-.about-actions button { background: #fde047; border-color: rgb(202 138 4 / 42%); padding-inline: 20px; }
-.about-actions :is(a, button):hover { filter: brightness(.97); }
+.about-actions .about-workspace { background: #fde047; border-color: rgb(202 138 4 / 42%); padding-inline: 20px; }
+.about-actions a:hover { filter: brightness(.97); }
 
 @media (max-width: 900px) {
   .about-purpose { grid-template-columns: 1fr; }

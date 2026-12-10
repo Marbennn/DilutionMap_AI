@@ -27,7 +27,7 @@ const team = [
   ['arthur.png', 'Arthur Mendoza', 'Director of Platform Operations', 'Enterprise distributor onboarding, compliance audit trails & multi-tenant SLA reliability'],
 ];
 
-export default function About({ openPanel }) {
+export default function About({ workspaceHref }) {
   return (
     <div className="about-page container">
       <header className="about-intro">
@@ -100,7 +100,7 @@ export default function About({ openPanel }) {
         </div>
         <div className="about-actions">
           <a href="/how-it-works">How It Works</a>
-          <button type="button" onClick={() => openPanel('workspace')}>Open Workspace <img src={asset('arrow.svg')} alt="" /></button>
+          <a href={workspaceHref} className="about-workspace">Open Workspace <img src={asset('arrow.svg')} alt="" /></a>
         </div>
       </section>
     </div>
